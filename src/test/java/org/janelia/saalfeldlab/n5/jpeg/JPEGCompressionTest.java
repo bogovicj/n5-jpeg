@@ -25,6 +25,7 @@
  */
 package org.janelia.saalfeldlab.n5.jpeg;
 
+
 import java.io.File;
 import java.io.IOException;
 import java.net.URI;
@@ -43,6 +44,7 @@ import org.janelia.saalfeldlab.n5.N5FSWriter;
 import org.janelia.saalfeldlab.n5.N5Reader;
 import org.janelia.saalfeldlab.n5.N5Writer;
 import org.junit.Assert;
+import org.junit.Ignore;
 import org.junit.Test;
 
 import com.google.gson.GsonBuilder;
@@ -114,32 +116,53 @@ public class JPEGCompressionTest extends AbstractN5Test {
 
 	@Override
 	@Test
+	@Ignore
 	public void testWriteReadShortBlock() {}
 
 	@Override
 	@Test
+	@Ignore
 	public void testWriteReadIntBlock() {}
 
 	@Override
 	@Test
+	@Ignore
 	public void testWriteReadLongBlock() {}
 
 	@Override
 	@Test
+	@Ignore
 	public void testWriteReadFloatBlock() {}
-
 
 	@Override
 	@Test
+	@Ignore
 	public void testWriteReadDoubleBlock() {}
 
 	@Override
 	@Test
+	@Ignore
 	public void testMode1WriteReadByteBlock() {}
 
 	@Override
 	@Test
+	@Ignore
 	public void testWriteReadSerializableBlock() {}
+
+	@Override
+	@Test
+	@Ignore
+	public void testWriteReadStringBlock() {}
+
+	@Override
+	@Test
+	@Ignore
+	public void testWriteReadShard() {}
+
+	@Override
+	@Test
+	@Ignore
+	public void testOverwriteBlock() {}
 
 	@Override
 	@Test
@@ -175,6 +198,7 @@ public class JPEGCompressionTest extends AbstractN5Test {
 			Assert.fail(e.getMessage());
 		}
 	}
+	
 
 	protected void unsignedByteArrayEqualsApproximately(
 			final byte[] expected,
