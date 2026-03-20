@@ -48,7 +48,6 @@ import org.junit.Test;
 import com.google.gson.GsonBuilder;
 
 /**
- * Lazy {@link BloscCompression} test using the abstract base class.
  *
  * @author Stephan Saalfeld &lt;saalfelds@janelia.hhmi.org&gt;
  */
@@ -107,9 +106,9 @@ public class JPEGCompressionTest extends AbstractN5Test {
 	protected Compression[] getCompressions() {
 
 		return new Compression[] {
-				new JPEGCompression(),
-				new JPEGCompression(97),
-				new JPEGCompression(95)
+				new JPEGCompression(100, blockSize),
+				new JPEGCompression(97, blockSize),
+				new JPEGCompression(95, blockSize)
 			};
 	}
 
@@ -144,7 +143,7 @@ public class JPEGCompressionTest extends AbstractN5Test {
 
 	@Override
 	@Test
-	public void testWriteReadByteBlock() throws URISyntaxException {
+	public void testWriteReadByteBlock() {
 
 		try (N5Writer n5 = createN5Writer()) {
 
@@ -172,7 +171,7 @@ public class JPEGCompressionTest extends AbstractN5Test {
 				}
 				++i;
 			}
-		} catch (final IOException e) {
+		} catch (final IOException | URISyntaxException e) {
 			Assert.fail(e.getMessage());
 		}
 	}
