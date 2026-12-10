@@ -49,7 +49,7 @@ import org.janelia.saalfeldlab.n5.serialization.NameConfig;
 
 
 @CompressionType("jpeg")
-@NameConfig.Name("jpeg")
+@NameConfig.Name("jpeg-compression")
 public class JPEGCompression implements Compression {
 
 	@CompressionParameter
@@ -69,7 +69,6 @@ public class JPEGCompression implements Compression {
 		this.quality = quality;
 		this.blockSize = blockSize;
 		this.dataType = dataType;
-
 	}
 
 	public JPEGCompression(final int quality, final int[] blockSize) {

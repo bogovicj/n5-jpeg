@@ -13,10 +13,10 @@
 
 	<groupId>org.janelia.saalfeldlab</groupId>
 	<artifactId>n5-jpeg</artifactId>
-	<version>0.0.1-beta2-SNAPSHOT</version>
+	<version>0.0.1-beta3-SNAPSHOT</version>
 
-	<name>N5 JPEG compression</name>
-	<description>JPEG compression for N5</description>
+	<name>N5 JPEG codec</name>
+	<description>JPEG array-to-bytes codec for N5 and Zarr v3</description>
 	<url>https://github.com/saalfeldlab/n5-jpeg</url>
 	<inceptionYear>2020</inceptionYear>
 	<organization>
@@ -89,7 +89,7 @@
 		<!-- NB: Deploy releases to the SciJava Maven repository. -->
 		<releaseProfiles>deploy-to-scijava</releaseProfiles>
 
-		<n5.version>4.0.0-alpha-11</n5.version>
+		<n5.version>4.0.2-SNAPSHOT</n5.version>
 	</properties>
 
 	<dependencies>
@@ -102,24 +102,6 @@
 		<dependency>
 			<groupId>junit</groupId>
 			<artifactId>junit</artifactId>
-			<scope>test</scope>
-		</dependency>
-		<dependency>
-			<groupId>net.imagej</groupId>
-			<artifactId>ij</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>org.janelia.saalfeldlab</groupId>
-			<artifactId>n5-imglib2</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>net.imglib2</groupId>
-			<artifactId>imglib2-ij</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>org.janelia.saalfeldlab</groupId>
-			<artifactId>n5</artifactId>
-			<classifier>tests</classifier>
 			<scope>test</scope>
 		</dependency>
 	</dependencies>
